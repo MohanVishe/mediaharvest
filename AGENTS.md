@@ -21,6 +21,8 @@ yt-dlp. Paste a link, see every format it offers, pick one, get the file.
 - `docs/HOW-IT-WORKS.md`: the flow from link to file, compression, and which
   file does what, in plain words.
 - `docs/CONFIGURATION.md`: every environment variable and yt-dlp option.
+- `docs/MCP.md`: connecting AI assistants, and what each MCP tool does.
+- `android/README.md`: building, signing and releasing the Android app.
 - Code comments: the why, next to the code.
 
 ## Tech stack
@@ -79,7 +81,13 @@ app/format_probe.py  — The link preview and the All formats picker (read-only)
 app/media_extras.py  — Extra yt-dlp postprocessors: disk check, smaller audio, lyrics, compression
 app/compress.py      — Makes videos smaller with ffmpeg (levels, per-stream command, GPU)
 app/app_settings.py  — The Settings page's choices (settings.json) and the Windows helper's files
+app/mcp_server.py    — The MCP server at /mcp: five tools for AI assistants, same checks as the page
+app/url_guard.py     — SSRF guard: refuses links to private and local addresses
+app/music_metadata.py — Music tags from what yt-dlp and the playlist entry already supply (no outside lookup)
+app/bg_tasks.py      — Keeps background asyncio tasks referenced and logs their errors
+server.json          — The MCP Registry entry; CI publishes it on each v* tag
 windows/MediaHarvest.ps1 — Windows helper: desktop shortcut, start/close, folder picker, restart with folders
+android/             — The Android app (Kotlin, Compose, yt-dlp on the phone); see android/README.md
 app/tests/           — pytest tests (asyncio_mode=auto)
 ui/src/app/          — Angular standalone components (no NgModules)
 ui/src/_mh-theme.sass — The page's look: colour tokens for light and dark, top bar, tabs, settings
