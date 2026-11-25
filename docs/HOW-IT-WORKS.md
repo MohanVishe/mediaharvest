@@ -139,6 +139,9 @@ MediaHarvest's image, so there's nothing extra to install.
 | **Strong** | AV1, at most 480p | Opus 48 kbps | 64% smaller | 82.8 |
 | **Any device** | H.264 in an MP4 | AAC 96 kbps | 20% smaller | 90 to 92 |
 
+Sound is Opus when the video is an MKV or WebM. An MP4 can't hold Opus, so
+there Medium and Strong use AAC at 96 and 80 kbps instead.
+
 **VMAF** is a 0 to 100 score of how close a re-encoded picture looks to the
 original, made by Netflix. Above about 93 most people can't tell the two apart.
 Around 90 a careful viewer can see some softness in fine detail.
