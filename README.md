@@ -14,6 +14,8 @@
 
 ![A pasted YouTube link: the preview shows the video and its 13 video and 12 audio formats. Below are Video, Audio, Captions and Thumbnail, the chosen options on one line, and the Downloading, Completed and Subscriptions tabs](docs/screenshot-preview.jpg)
 
+**Project page:** [mohanvishe.vercel.app/projects/mediaharvest](https://mohanvishe.vercel.app/projects/mediaharvest) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
+
 ## What it does
 
 **Any link, every option.** Paste a link and MediaHarvest shows what it is and how
